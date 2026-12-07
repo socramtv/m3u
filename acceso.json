@@ -81,6 +81,16 @@
           "name": "Papa"
         }
       ]
+    },
+    {
+      "name": "Alvaro",
+      "pin_hash": "44ae7e8eb34c42c5a3b7fa5019efdd1034ab3b7b82899c71c5ad286b668d5ab7",
+      "devices": [
+        {
+          "id": "EC821D09 (ONEPLUS CPH2653)",
+          "name": "Alvaro"
+        }
+      ]
     }
   ],
   "log_url": "https:\/\/script.google.com\/macros\/s\/AKfycbwogQGjMoGgVgOTXdwts-kCblMVkOB9aOy8fF9g34Qou317tFtylyKaGpC8d_l6I48kYA\/exec"
